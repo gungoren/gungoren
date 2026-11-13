@@ -13,8 +13,9 @@
 ### Recent blog posts from [medium](https://mehgungoren.medium.com)
 
 <!-- DATA:START -->
-### 2026 (49)
+### 2026 (50)
 
+- 2026-11-12 · `EN` [Service-to-Service Authentication: mTLS](https://mehgungoren.medium.com/service-to-service-authentication-mtls-b98461f758dc?source=rss-f5aa7ac13434------2)
 - 2026-11-09 · `TR` [Secret Management Nasıl Yapılır?](https://mehgungoren.medium.com/secret-management-nas%C4%B1l-yap%C4%B1l%C4%B1r-ce2a901b0c10?source=rss-f5aa7ac13434------2)
 - 2026-11-05 · `EN` [GraphQL vs REST: API Design Trade-offs](https://mehgungoren.medium.com/graphql-vs-rest-api-design-trade-offs-b4608e25ce44?source=rss-f5aa7ac13434------2)
 - 2026-11-02 · `TR` [Blue-Green Deployment Nasıl Çalışır? 45 Dakikalık Geri Alma Dramı](https://mehgungoren.medium.com/blue-green-deployment-nas%C4%B1l-%C3%A7al%C4%B1%C5%9F%C4%B1r-45-dakikal%C4%B1k-geri-alma-dram%C4%B1-4d8e9eea87a1?source=rss-f5aa7ac13434------2)
