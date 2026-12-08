@@ -13,8 +13,9 @@
 ### Recent blog posts from [medium](https://mehgungoren.medium.com)
 
 <!-- DATA:START -->
-### 2026 (50)
+### 2026 (51)
 
+- 2026-12-07 · `TR` [Zero Trust Nedir?](https://mehgungoren.medium.com/zero-trust-nedir-61634bc7b5fc?source=rss-f5aa7ac13434------2)
 - 2026-11-12 · `EN` [Service-to-Service Authentication: mTLS](https://mehgungoren.medium.com/service-to-service-authentication-mtls-b98461f758dc?source=rss-f5aa7ac13434------2)
 - 2026-11-09 · `TR` [Secret Management Nasıl Yapılır?](https://mehgungoren.medium.com/secret-management-nas%C4%B1l-yap%C4%B1l%C4%B1r-ce2a901b0c10?source=rss-f5aa7ac13434------2)
 - 2026-11-05 · `EN` [GraphQL vs REST: API Design Trade-offs](https://mehgungoren.medium.com/graphql-vs-rest-api-design-trade-offs-b4608e25ce44?source=rss-f5aa7ac13434------2)
