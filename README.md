@@ -13,8 +13,9 @@
 ### Recent blog posts from [medium](https://mehgungoren.medium.com)
 
 <!-- DATA:START -->
-### 2026 (54)
+### 2026 (55)
 
+- 2026-12-21 · `TR` [12-Factor App: Modern Uygulama Nasıl Tasarlanır?](https://mehgungoren.medium.com/12-factor-app-modern-uygulama-nas%C4%B1l-tasarlan%C4%B1r-4a641c4d3a3a?source=rss-f5aa7ac13434------2)
 - 2026-12-17 · `EN` [Secrets Management at Scale: Vault](https://mehgungoren.medium.com/secrets-management-at-scale-vault-438531871633?source=rss-f5aa7ac13434------2)
 - 2026-12-14 · `TR` [Supply Chain Security: Dependency’lerine Güveniyor musun?](https://mehgungoren.medium.com/supply-chain-security-dependencylerine-g%C3%BCveniyor-musun-e54f6a5bb5e2?source=rss-f5aa7ac13434------2)
 - 2026-12-10 · `EN` [Database Sharding: Horizontal Scaling Beyond Single Servers](https://mehgungoren.medium.com/database-sharding-horizontal-scaling-beyond-single-servers-0c76a2ecbf8d?source=rss-f5aa7ac13434------2)
